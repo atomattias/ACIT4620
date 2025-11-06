@@ -1,0 +1,32 @@
+# Core dependencies
+pandas>=1.5.0
+numpy>=1.23.0
+matplotlib>=3.6.0
+seaborn>=0.12.0
+Pillow>=9.0.0
+
+# PyTorch (adjust based on your system)
+# For CPU only:
+torch>=2.0.0
+torchvision>=0.15.0
+
+# For CUDA 11.8 (uncomment if using GPU):
+# torch>=2.0.0+cu118
+# torchvision>=0.15.0+cu118
+
+# For CUDA 12.1 (uncomment if using GPU):
+# torch>=2.0.0+cu121
+# torchvision>=0.15.0+cu121
+
+# Computer Vision
+opencv-python>=4.7.0
+
+# Jupyter
+jupyter>=1.0.0
+notebook>=6.5.0
+ipykernel>=6.20.0
+
+# Optional but recommended
+tqdm>=4.64.0
+scikit-learn>=1.2.0
+
